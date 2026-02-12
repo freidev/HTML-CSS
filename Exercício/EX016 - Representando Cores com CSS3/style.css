@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    /*height: 100%;*/
+}
+
+body {
+    background-image: linear-gradient(to right,#45C4B0, #DAFDBA);
+}
+main{
+    background-color: white;
+    /* Arrendondamento das bordas */
+    border-radius: 10px;
+    box-shadow:  5px 5px 15px rgba(37, 106, 96, 0.608);
+    /* Largura */
+    width: 600px;
+    /* Acochoamento */
+    padding: 10px;
+    /* Centraliza independente da tela */
+    margin: auto;
+}
+
+h1{
+    color: #13678A;
+    text-align: center;
+    text-shadow: 1px 1px 2px #0a3345be;
+}
+
+h2{
+    color: #45C4B0;
+}
+
+
+p{
+    text-align: justify;
+}
